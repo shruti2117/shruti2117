@@ -1,7 +1,7 @@
 # 💫 Hi 👋, I'm Shruti
 **A passionate Computer Science Engineer || AI/ML || Interested in Research**
 
-Email Me ✉️ **samshruti3912@gmail.com** For Project.
+Email Me ✉️ **sh.shruti85@gmail.com** For Project.
 
 ## 🌐 Socials:
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:samshruti3912@gmail.com)
